@@ -1,0 +1,239 @@
+{
+  "get_shipments_at_risk": {
+    "additionalProperties": false,
+    "properties": {
+      "min_severity": {
+        "default": "low",
+        "description": "Severidad mínima de alertas e incidentes",
+        "enum": [
+          "low",
+          "medium",
+          "high",
+          "critical"
+        ],
+        "title": "Min Severity",
+        "type": "string"
+      },
+      "destination": {
+        "anyOf": [
+          {
+            "maxLength": 80,
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "Código, nombre parcial o país del destino",
+        "title": "Destination"
+      },
+      "include_incidents": {
+        "default": true,
+        "description": "false para ignorar incidentes operativos abiertos",
+        "title": "Include Incidents",
+        "type": "boolean"
+      },
+      "limit": {
+        "default": 10,
+        "maximum": 25,
+        "minimum": 1,
+        "title": "Limit",
+        "type": "integer"
+      }
+    },
+    "title": "GetShipmentsAtRiskArgs",
+    "type": "object"
+  },
+  "generate_delay_report": {
+    "additionalProperties": false,
+    "properties": {
+      "group_by": {
+        "default": "carrier",
+        "enum": [
+          "carrier",
+          "destination",
+          "customer"
+        ],
+        "title": "Group By",
+        "type": "string"
+      },
+      "since_days": {
+        "default": 30,
+        "description": "Ventana de ETA en días",
+        "maximum": 90,
+        "minimum": 1,
+        "title": "Since Days",
+        "type": "integer"
+      },
+      "format": {
+        "const": "csv",
+        "default": "csv",
+        "title": "Format",
+        "type": "string"
+      }
+    },
+    "title": "GenerateDelayReportArgs",
+    "type": "object"
+  },
+  "propose_reroute": {
+    "additionalProperties": false,
+    "properties": {
+      "shipment_reference": {
+        "description": "p. ej. SHP-0001",
+        "pattern": "^SHP-\\d{4}$",
+        "title": "Shipment Reference",
+        "type": "string"
+      },
+      "new_destination_code": {
+        "description": "UN/LOCODE, p. ej. USLGB",
+        "pattern": "^[A-Z]{5}$",
+        "title": "New Destination Code",
+        "type": "string"
+      },
+      "reason": {
+        "maxLength": 300,
+        "minLength": 10,
+        "title": "Reason",
+        "type": "string"
+      }
+    },
+    "required": [
+      "shipment_reference",
+      "new_destination_code",
+      "reason"
+    ],
+    "title": "ProposeRerouteArgs",
+    "type": "object"
+  },
+  "search_documents": {
+    "additionalProperties": false,
+    "properties": {
+      "query": {
+        "description": "Pregunta o términos a buscar en documentos",
+        "maxLength": 300,
+        "minLength": 3,
+        "title": "Query",
+        "type": "string"
+      },
+      "doc_type": {
+        "anyOf": [
+          {
+            "enum": [
+              "policy",
+              "runbook",
+              "sla",
+              "contract"
+            ],
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "policy, runbook, sla o contract; omítelo si dudas",
+        "title": "Doc Type"
+      },
+      "mode": {
+        "default": "hybrid",
+        "description": "hybrid por defecto; lexical para códigos exactos",
+        "enum": [
+          "vector",
+          "lexical",
+          "hybrid"
+        ],
+        "title": "Mode",
+        "type": "string"
+      },
+      "rerank": {
+        "default": false,
+        "description": "true si la primera búsqueda fue ambigua",
+        "title": "Rerank",
+        "type": "boolean"
+      },
+      "k": {
+        "default": 4,
+        "maximum": 5,
+        "minimum": 1,
+        "title": "K",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "title": "SearchDocumentsArgs",
+    "type": "object"
+  },
+  "query_network_graph": {
+    "additionalProperties": false,
+    "properties": {
+      "question": {
+        "description": "La pregunta del usuario",
+        "maxLength": 300,
+        "minLength": 3,
+        "title": "Question",
+        "type": "string"
+      },
+      "entity": {
+        "anyOf": [
+          {
+            "maxLength": 80,
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "description": "Entidad de partida: SHP-0001, CUS-002, SKU-VAC-01, USHOU, OCN o un nombre",
+        "title": "Entity"
+      },
+      "hops": {
+        "default": 2,
+        "description": "Saltos para propagar el riesgo",
+        "maximum": 3,
+        "minimum": 1,
+        "title": "Hops",
+        "type": "integer"
+      },
+      "k": {
+        "default": 4,
+        "maximum": 6,
+        "minimum": 1,
+        "title": "K",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "question"
+    ],
+    "title": "QueryNetworkGraphArgs",
+    "type": "object"
+  },
+  "recall_memory": {
+    "additionalProperties": false,
+    "properties": {
+      "query": {
+        "description": "Qué recordar del usuario",
+        "maxLength": 300,
+        "minLength": 3,
+        "title": "Query",
+        "type": "string"
+      },
+      "k": {
+        "default": 4,
+        "maximum": 8,
+        "minimum": 1,
+        "title": "K",
+        "type": "integer"
+      }
+    },
+    "required": [
+      "query"
+    ],
+    "title": "RecallMemoryArgs",
+    "type": "object"
+  }
+}

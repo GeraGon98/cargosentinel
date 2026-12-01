@@ -1,0 +1,45 @@
+{"id": "r001", "question": "¿En qué rango de temperatura se transportan las vacunas refrigeradas?", "relevant": ["policy/cold-chain#Rango de temperatura"]}
+{"id": "r002", "question": "¿Cuántas horas de demora puede acumular un embarque con vacunas antes de la evaluación de calidad?", "relevant": ["policy/cold-chain#Tiempo máximo de demora"]}
+{"id": "r003", "question": "¿Qué pasa con un lote de vacunas que supera 72 horas de demora?", "relevant": ["policy/cold-chain#Tiempo máximo de demora"]}
+{"id": "r004", "question": "¿Cada cuánto registra lecturas el data logger de un contenedor reefer?", "relevant": ["policy/cold-chain#Registro y evidencia"]}
+{"id": "r005", "question": "¿Qué transportistas tienen contenedores refrigerados certificados?", "relevant": ["policy/cold-chain#Desvíos con carga refrigerada", "contract/oceanic-lines#Carga especial", "contract/pacific-freight#Carga especial"]}
+{"id": "r006", "question": "¿Qué documentos necesita un embarque de materiales peligrosos para salir del puerto?", "relevant": ["policy/hazardous-materials#Documentación obligatoria"]}
+{"id": "r007", "question": "¿Qué puertos están autorizados para recibir carga peligrosa?", "relevant": ["policy/hazardous-materials#Puertos y transportistas autorizados"]}
+{"id": "r008", "question": "¿Se puede desviar carga peligrosa al puerto alterno más cercano?", "relevant": ["policy/hazardous-materials#Desvíos"]}
+{"id": "r009", "question": "¿Cómo se registra un derrame de carga peligrosa?", "relevant": ["policy/hazardous-materials#Incidentes"]}
+{"id": "r010", "question": "¿Por cuánto se asegura la carga frágil?", "relevant": ["policy/fragile-cargo#Seguro y declaración de valor"]}
+{"id": "r011", "question": "¿Qué porcentaje de las cajas de monitores de signos vitales se inspecciona al llegar?", "relevant": ["policy/fragile-cargo#Inspección a la llegada"]}
+{"id": "r012", "question": "¿Quién aprueba un desvío que agrega dos transbordos a carga frágil?", "relevant": ["policy/fragile-cargo#Transbordos"]}
+{"id": "r013", "question": "¿En cuánto tiempo hay que avisar a un cliente critical de un riesgo de retraso?", "relevant": ["policy/customer-notification#Plazos por nivel de servicio", "sla/service-tiers#Nivel critical"]}
+{"id": "r014", "question": "¿Qué información debe incluir el aviso de retraso a un cliente?", "relevant": ["policy/customer-notification#Contenido del aviso"]}
+{"id": "r015", "question": "¿Puede el asistente enviar notificaciones a clientes de forma automática?", "relevant": ["policy/customer-notification#Aprobación"]}
+{"id": "r016", "question": "¿Qué queda registrado en la bitácora cuando se envía un aviso a un cliente?", "relevant": ["policy/customer-notification#Registro"]}
+{"id": "r017", "question": "¿Qué puede aprobar el supervisor de transporte N2?", "relevant": ["policy/escalation#Niveles", "policy/approvals#Quién aprueba"]}
+{"id": "r018", "question": "¿Cuándo se escala un riesgo al gerente de operaciones?", "relevant": ["policy/escalation#Cuándo escalar"]}
+{"id": "r019", "question": "¿En cuánto tiempo debe responder N2 fuera del horario laboral?", "relevant": ["policy/escalation#Tiempos de respuesta interna"]}
+{"id": "r020", "question": "¿Qué acciones requieren aprobación humana?", "relevant": ["policy/approvals#Acciones que requieren aprobación"]}
+{"id": "r021", "question": "¿Cuándo vence una propuesta de desvío pendiente?", "relevant": ["policy/approvals#Vigencia de una propuesta"]}
+{"id": "r022", "question": "¿Qué evidencia mínima lleva una propuesta de acción?", "relevant": ["policy/approvals#Evidencia mínima"]}
+{"id": "r023", "question": "¿Qué tolerancia de entrega tiene un cliente priority?", "relevant": ["sla/service-tiers#Nivel priority"]}
+{"id": "r024", "question": "¿Qué nivel de servicio tiene Mercado Horizonte y cuánta tolerancia?", "relevant": ["sla/service-tiers#Nivel standard"]}
+{"id": "r025", "question": "Si hay que elegir qué embarques desviar primero, ¿cuál es el orden?", "relevant": ["sla/service-tiers#Prioridad ante recursos escasos"]}
+{"id": "r026", "question": "¿Cuánto crédito recibe un cliente critical por día de retraso?", "relevant": ["sla/delay-compensation#Créditos por nivel"]}
+{"id": "r027", "question": "¿Se da crédito al cliente si el retraso fue por un huracán?", "relevant": ["sla/delay-compensation#Exclusiones"]}
+{"id": "r028", "question": "¿Cómo se cubre el crédito al cliente cuando el retraso es culpa del transportista?", "relevant": ["sla/delay-compensation#Recuperación con el transportista"]}
+{"id": "r029", "question": "¿Cómo detecta el sistema que un huracán afecta un embarque?", "relevant": ["runbook/hurricane#Detección"]}
+{"id": "r030", "question": "¿Qué se hace en las primeras dos horas de un aviso de huracán?", "relevant": ["runbook/hurricane#Primeras 2 horas"]}
+{"id": "r031", "question": "¿Cuándo conviene esperar fondeado en vez de desviar por un huracán?", "relevant": ["runbook/hurricane#Opciones de mitigación"]}
+{"id": "r032", "question": "¿Cuánta congestión hay que esperar cuando reabre un puerto tras un huracán?", "relevant": ["runbook/hurricane#Después del huracán"]}
+{"id": "r033", "question": "¿Cuál es el puerto alterno de Port of Rotterdam?", "relevant": ["runbook/port-closure#Tabla de puertos alternos"]}
+{"id": "r034", "question": "¿Un cierre de puerto afecta a embarques que solo hacen transbordo ahí?", "relevant": ["runbook/port-closure#Embarques afectados"]}
+{"id": "r035", "question": "¿Qué hay que confirmar antes de actuar por un cierre de puerto?", "relevant": ["runbook/port-closure#Verificación"]}
+{"id": "r036", "question": "¿Qué magnitud de sismo activa el procedimiento?", "relevant": ["runbook/earthquake#Umbral"]}
+{"id": "r037", "question": "¿Qué pasos se siguen después de un sismo fuerte cerca de un puerto?", "relevant": ["runbook/earthquake#Acciones"]}
+{"id": "r038", "question": "¿Qué pasa si hay una réplica después del sismo?", "relevant": ["runbook/earthquake#Réplicas"]}
+{"id": "r039", "question": "¿Qué devuelve la herramienta propose_reroute?", "relevant": ["runbook/reroute-procedure#Propuesta"]}
+{"id": "r040", "question": "¿Cuánto cuesta desviar un contenedor?", "relevant": ["runbook/reroute-procedure#Costos"]}
+{"id": "r041", "question": "¿Con qué severidad se registra una retención aduanal?", "relevant": ["runbook/customs-hold#Registro"]}
+{"id": "r042", "question": "¿Cuál es la causa más común de una retención en aduana?", "relevant": ["runbook/customs-hold#Documentos que se revisan"]}
+{"id": "r043", "question": "¿Cuál es la penalización por retraso de Oceanic Lines?", "relevant": ["contract/oceanic-lines#Penalización por retraso"]}
+{"id": "r044", "question": "¿En cuánto tiempo debe responder Pacific Freight a una solicitud de estatus?", "relevant": ["contract/pacific-freight#Tiempo de respuesta"]}
+{"id": "r045", "question": "¿Qué transportista está certificado para materiales peligrosos?", "relevant": ["contract/atlantic-cargo#Carga especial", "policy/hazardous-materials#Puertos y transportistas autorizados"]}

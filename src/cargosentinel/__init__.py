@@ -1,0 +1,1 @@
+"""CargoSentinel application package."""

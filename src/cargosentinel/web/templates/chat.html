@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CargoSentinel</title>
+    <link rel="stylesheet" href="/static/chat.css">
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <button id="new-chat" type="button" class="new-chat">+ Nuevo chat</button>
+        <nav aria-label="Conversaciones">
+          <ul id="chat-list" class="chat-list"></ul>
+        </nav>
+      </aside>
+
+      <main class="chat-shell">
+        <header>
+          <p class="eyebrow">OPERATIONS INTELLIGENCE</p>
+          <h1>CargoSentinel</h1>
+          <p class="subtitle">Consulta embarques y riesgos externos (clima y sismos).</p>
+        </header>
+
+        <section id="messages" class="messages" aria-live="polite"></section>
+
+        <form id="chat-form" class="composer">
+          <label class="sr-only" for="message">Tu consulta</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="2"
+            maxlength="2000"
+            placeholder="Ej.: ¿Qué embarques están en riesgo? · ORD-1002 · Hospital Central"
+            required
+          ></textarea>
+          <button id="send" type="submit">Enviar</button>
+        </form>
+        <p class="hint">
+          Enter envía · Shift+Enter agrega una línea. El chat solo consulta información; no
+          ejecuta cambios.
+        </p>
+      </main>
+    </div>
+    <script type="module" src="/static/chat.js"></script>
+  </body>
+</html>
