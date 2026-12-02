@@ -145,7 +145,6 @@ flowchart LR
 | Automated tests and evaluation sets | Working |
 | Evaluation results report | In development |
 | Natural-language queries to the database (Text-to-SQL); the safety validator already exists | In development |
-| Multi-step agent workflows (LangGraph) | Planned |
 | Approval dashboard for pending actions | Planned |
 
 > All project data (companies, shipments, contracts) is **synthetic**; no real data from any
