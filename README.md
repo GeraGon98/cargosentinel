@@ -34,7 +34,7 @@ sources together in one place and answers three questions:
 2. **What part of my operation does it affect?** It links each event to the exposed
    shipments.
 3. **What should I do?** It assesses the risk, looks up the applicable policies, and
-   suggests actions (delay report, reroute, customer notification).
+   suggests actions (a delay report or a reroute).
 
 The analyst works through a **natural-language chat**: they can ask "which shipments are
 headed to Houston and at risk?" or "what penalty applies to the carrier of SHP-0001?"
@@ -85,7 +85,8 @@ a person must be able to trust the shape of the answer, not just its text.
 ### 4. Everything external is untrusted
 
 Events, documents, and tool results go through **security filters** before reaching the
-model: prompt-injection detection, sensitive-data masking, and query validation. Every
+model: prompt-injection detection, sensitive-data masking, and checks on tool
+arguments. Every
 action is recorded in an **audit log**. *Why:* a system connected to external sources is an
 attack surface; security is designed in from the start, following the OWASP Top 10 for LLM
 Applications.
@@ -138,13 +139,12 @@ flowchart LR
 | Ingestion of real external events (NWS weather alerts, USGS earthquakes) | Working |
 | Event-to-shipment linking and risk assessment with structured output | Working |
 | Web chat that queries the operation in natural language | Working |
-| 12 tools exposed via MCP, with risk levels and human approval | Working |
+| 15 tools exposed via MCP, with risk levels and human approval | Working |
 | Security layer: input/output filters and audit log | Working |
 | Search over 16 internal documents and operation graph | Working |
 | Short- and long-term conversation memory per user | Working |
 | Automated tests and evaluation sets | Working |
 | Evaluation results report | In development |
-| Natural-language queries to the database (Text-to-SQL); the safety validator already exists | In development |
 | Approval dashboard for pending actions | Planned |
 
 > All project data (companies, shipments, contracts) is **synthetic**; no real data from any
